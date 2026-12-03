@@ -1,0 +1,103 @@
+{
+  "manifest_version": 3,
+  "name": "Honey Bear Theme",
+  "version": "1.0.0",
+  "description": "A cozy autumn theme with honey gold, oak brown, soft cream and a little bear hugging an acorn.",
+  "icons": {
+    "128": "logo/logo128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": {
+        "100": "images/fitted-100.png",
+        "200": "images/fitted-200.png"
+      }
+    },
+    "colors": {
+      "frame": [
+        140,
+        90,
+        36
+      ],
+      "frame_inactive": [
+        180,
+        128,
+        72
+      ],
+      "toolbar": [
+        246,
+        234,
+        211
+      ],
+      "tab_text": [
+        83,
+        55,
+        30
+      ],
+      "tab_background_text": [
+        251,
+        243,
+        227
+      ],
+      "tab_background_text_inactive": [
+        251,
+        243,
+        227
+      ],
+      "bookmark_text": [
+        83,
+        55,
+        30
+      ],
+      "toolbar_text": [
+        83,
+        55,
+        30
+      ],
+      "toolbar_button_icon": [
+        83,
+        55,
+        30
+      ],
+      "omnibox_background": [
+        251,
+        243,
+        227
+      ],
+      "omnibox_text": [
+        83,
+        55,
+        30
+      ],
+      "ntp_background": [
+        251,
+        243,
+        227
+      ],
+      "ntp_text": [
+        83,
+        55,
+        30
+      ],
+      "ntp_link": [
+        140,
+        90,
+        36
+      ],
+      "ntp_header": [
+        83,
+        55,
+        30
+      ],
+      "button_background": [
+        217,
+        165,
+        88
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center bottom",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}
